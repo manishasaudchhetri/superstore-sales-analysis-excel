@@ -15,3 +15,4 @@
 
 ## Dashboard
 ![Dashboard](Dashboard.png)
+**To explore the interactive version:** download `Superstore_Sales_Analysis.xlsx` from this page and open it in Excel (the slicers work there).
